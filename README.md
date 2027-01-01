@@ -90,7 +90,8 @@ Options for customizing the plots created:
   -cm, --colormap COLORMAP
                         Specify a valid matplotlib colormap for the heatmap
   -f, --format [{png,jpg,jpeg,webp,svg,pdf,eps,json} ...]
-                        Specify the output format of the plots, which are in addition to the html files
+                        Specify output formats in addition to HTML. For Plotly plots with Kaleido 1.x,
+                        EPS is unsupported. Use pdf or svg instead.
   --plots [{kde,hex,dot} ...]
                         Specify which bivariate plots have to be made.
   --legacy [{kde,dot,hex} ...]
