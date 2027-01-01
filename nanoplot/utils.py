@@ -186,7 +186,10 @@ def get_args():
     visual.add_argument(
         "-f",
         "--format",
-        help="Specify the output format of the plots, which are in addition to the html files",
+        help=(
+            "Specify output formats in addition to HTML. For Plotly plots with Kaleido 1.x, "
+            "EPS is unsupported. Use pdf or svg instead."
+        ),
         default=["png"],
         nargs="*",
         choices=["png", "jpg", "jpeg", "webp", "svg", "pdf", "eps", "json"],
